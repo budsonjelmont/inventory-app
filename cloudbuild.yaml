@@ -31,7 +31,7 @@ images:
 
 substitutions:
   _IMAGE_NAME: '${_REGION}-docker.pkg.dev/${_PROJECT_ID}/${_REPOSITORY}/${_SERVICE_NAME}:${COMMIT_SHA}'
-  _PROJECT_ID: 'your-project-id' # Recommended to override at runtime
+  _PROJECT_ID: 'qwiklabs-gcp-02-9ec040063a0b' # Recommended to override at runtime
   _REGION: 'us-east4'
   _SERVICE_NAME: 'inventory-api'
   _REPOSITORY: 'cloud-run-source-deploy'
